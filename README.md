@@ -1,3 +1,9 @@
+
+
+<img src="preview-image.png" alt="Tristan Chidley Family Tree" width="1280">
+
+
+
 # Family Tree - Tristan Chidley
 
 An interactive pedigree family tree for Tristan Chidley, tracing the Chidley, Prout, Matthews, Barrass, Grose, Lobb, Cole, Truscott, Webb, Lakeman and related Cornish families.
