@@ -1,6 +1,6 @@
 
 
-<img src="preview-image.png" alt="Tristan Chidley Family Tree" width="1280">
+<img src="images/preview-image.png" alt="Tristan Chidley Family Tree" width="1280">
 
 
 
