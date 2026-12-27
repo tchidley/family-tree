@@ -92,3 +92,6 @@ Living people are shown with limited detail. If you are a relative and want a co
 - More census, parish register, certificate and photo records behind each profile
 - Rose Chidley's maiden name, Henry Prout's and Annie Ellacott's parents, Agnes Collinson's family
 - Earlier Grose, Lobb, Lakeman, Truscott and Matthews generations in Cornwall and Devon
+
+
+## Contact Tristan to update the tree: chidleytristan@gmail.com
