@@ -1,6 +1,9 @@
 
-
-<img src="images/preview-image.png" alt="Tristan Chidley Family Tree" width="1280">
+<p align="center">
+  <a href="https://tchidley.github.io/family-tree/">
+    <img src="images/preview-image.png" alt="Tristan Chidley Family Tree" width="100%">
+  </a>
+</p>
 
 
 
@@ -10,9 +13,15 @@ An interactive pedigree family tree for Tristan Chidley, tracing the Chidley, Pr
 
 Built as a single self-contained `index.html` file for GitHub Pages. No build step, no dependencies, no database.
 
+
 ## Live site
 
-Enable GitHub Pages in this repo: **Settings > Pages > Deploy from a branch > `main` / `(root)`**, then the tree is served from `index.html` at the repo root.
+**[https://tchidley.github.io/family-tree/](https://tchidley.github.io/family-tree/)**
+
+Click the image at the top of this page, or the link above, to view the interactive tree.
+
+
+
 
 ## How to use it
 
